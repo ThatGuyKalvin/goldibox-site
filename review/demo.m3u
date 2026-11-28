@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="https://thatguykalvin.github.io/goldibox-site/review/demo.xml"
+#EXTINF:-1 tvg-id="demo.bipbop" tvg-name="Bip Bop" group-title="Demo",Bip Bop (HLS, fMP4)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="demo.bipbop169" tvg-name="Bip Bop 16:9" group-title="Demo",Bip Bop 16:9 (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="demo.hevc" tvg-name="HEVC Sample" group-title="Demo",HEVC Sample (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8
+#EXTINF:-1 tvg-id="demo.atmos" tvg-name="Dolby Vision and Atmos" group-title="Demo",Dolby Vision and Atmos Sample (HLS)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_dv_atmos/main.m3u8
+#EXTINF:-1 tvg-id="demo.bbb" tvg-name="Big Buck Bunny" group-title="Open Movies",Big Buck Bunny (CC BY, Blender Foundation)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
