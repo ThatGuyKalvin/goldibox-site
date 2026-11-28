@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://thatguykalvin.github.io/goldibox-site/review/demo.xml"
+#EXTM3U x-tvg-url="https://goldibox.kalvin.dev/review/demo.xml"
 #EXTINF:-1 tvg-id="demo.bipbop" tvg-name="Bip Bop" group-title="Demo",Bip Bop (HLS, fMP4)
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
 #EXTINF:-1 tvg-id="demo.bipbop169" tvg-name="Bip Bop 16:9" group-title="Demo",Bip Bop 16:9 (HLS)
